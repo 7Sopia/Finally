@@ -6,10 +6,12 @@
   text-decoration: none;
   box-sizing: border-box;
 }
+
 body {
   background-color: #ffffff;
   overflow-x: hidden;
 }
+
 .up_section {
   display: flex;
   justify-content: space-between;
@@ -32,6 +34,8 @@ body {
 
   .buttons {
     margin-top: -7px;
+    
+
     .first {
       background-color: rgba(245, 247, 250, 1);
       color: #4caf4f;
@@ -39,7 +43,11 @@ body {
       width: 77px;
       height: 40px;
       border-radius: 6px;
+      &:hover {
+      animation: zoom 2s linear infinite;
     }
+    }
+
     .second {
       background-color: #4caf4f;
       color: rgba(245, 247, 250, 1);
@@ -47,9 +55,13 @@ body {
       width: 77px;
       height: 40px;
       border-radius: 6px;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
     }
   }
 }
+
 .home {
   width: 100%;
   min-height: 0;
@@ -58,6 +70,7 @@ body {
     margin-top: 70px;
     margin-left: 100px;
   }
+
   .hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -113,6 +126,11 @@ body {
       background-color: #4caf4f;
       border: none;
       color: #ffffff;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
+
+
     }
 
     img {
@@ -128,6 +146,7 @@ body {
       margin-top: 50px;
       margin-right: 150px;
     }
+
     .icons {
       display: flex;
       gap: 5px;
@@ -136,9 +155,11 @@ body {
       font-size: 10px;
       margin-left: 750px;
       margin-top: 25px;
+
       .green {
         color: #4caf4f;
       }
+
       .gray {
         color: #c3e1c7;
       }
@@ -148,6 +169,7 @@ body {
   .our_clients {
     margin-top: 40px;
     text-align: center;
+
     h2 {
       font-family: "Inter";
       font-weight: 600;
@@ -156,6 +178,7 @@ body {
       width: 100%;
       text-align: center;
     }
+
     p {
       font-family: "Inter";
       font-weight: 400;
@@ -164,6 +187,7 @@ body {
       text-align: center;
       color: #717171;
     }
+
     ul {
       display: flex;
       list-style: none;
@@ -172,6 +196,7 @@ body {
       justify-content: center;
     }
   }
+
   .community {
     margin-top: 40px;
 
@@ -185,6 +210,7 @@ body {
       margin-left: 480px;
       margin-bottom: 20px;
     }
+
     .shua {
       font-family: "Inter";
       font-weight: 400;
@@ -193,6 +219,7 @@ body {
       text-align: center;
       color: #717171;
     }
+
     .cards {
       display: flex;
       gap: 10px;
@@ -200,6 +227,7 @@ body {
       gap: 126px;
       margin-top: 30px;
       margin-left: 10px;
+
       .card_one {
         width: 298px;
         height: 200px;
@@ -210,6 +238,7 @@ body {
         img {
           margin-left: 100px;
         }
+
         h1 {
           font-family: "Inter";
           font-weight: 700;
@@ -218,6 +247,7 @@ body {
           text-align: center;
           color: #4d4d4d;
         }
+
         p {
           font-family: "Inter";
           font-weight: 400;
@@ -227,6 +257,7 @@ body {
           color: #717171;
         }
       }
+
       .card_two {
         width: 299px;
         height: 200px;
@@ -237,6 +268,7 @@ body {
         img {
           margin-left: 100px;
         }
+
         h1 {
           font-family: "Inter";
           font-weight: 700;
@@ -245,6 +277,7 @@ body {
           text-align: center;
           color: #4d4d4d;
         }
+
         p {
           font-family: "Inter";
           font-weight: 400;
@@ -254,6 +287,7 @@ body {
           color: #717171;
         }
       }
+
       .card_three {
         width: 299px;
         height: 200px;
@@ -264,6 +298,7 @@ body {
         img {
           margin-left: 100px;
         }
+
         h1 {
           font-family: "Inter";
           font-weight: 700;
@@ -272,6 +307,7 @@ body {
           text-align: center;
           color: #4d4d4d;
         }
+
         p {
           font-family: "Inter";
           font-weight: 400;
@@ -303,10 +339,12 @@ body {
       margin-top: 50px;
       margin-left: 50px;
     }
+
     .text {
       margin-top: 70px;
       margin-right: 50px;
     }
+
     h1 {
       grid-column: 1;
       grid-row: 1;
@@ -346,8 +384,12 @@ body {
       background-color: #4caf4f;
       border: none;
       color: #ffffff;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
     }
   }
+
   .statistics {
     width: 100%;
     min-height: 270px;
@@ -361,6 +403,7 @@ body {
     .statistic {
       margin-top: 25px;
       margin-left: 140px;
+
       h2 {
         font-family: "Inter";
         font-weight: 600;
@@ -368,6 +411,7 @@ body {
         line-height: 44px;
         width: 408px;
         color: #4d4d4d;
+
         span {
           font-family: "Inter";
           font-weight: 600;
@@ -376,6 +420,7 @@ body {
           color: #4caf4f;
         }
       }
+
       p {
         font-family: "Inter";
         font-weight: 400;
@@ -384,6 +429,7 @@ body {
         width: 540px;
       }
     }
+
     .items {
       margin-top: 35px;
       display: flex;
@@ -395,6 +441,7 @@ body {
         align-items: center;
         gap: 16px;
       }
+
       h3 {
         font-family: "Inter";
         font-weight: 700;
@@ -402,6 +449,7 @@ body {
         line-height: 36px;
         color: #4d4d4d;
       }
+
       p {
         font-family: "Inter";
         font-weight: 400;
@@ -411,6 +459,7 @@ body {
       }
     }
   }
+
   .site_footer {
     margin-top: 30px;
     width: 100%;
@@ -470,8 +519,12 @@ body {
       background-color: #4caf4f;
       border: none;
       color: #ffffff;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
     }
   }
+
   .tesla {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -494,6 +547,7 @@ body {
         margin-top: 10px;
       }
     }
+
     .tesla_info {
       grid-column: 2;
       grid-row: 1;
@@ -507,6 +561,7 @@ body {
         font-size: 20px;
         line-height: 28px;
       }
+
       p {
         color: #717171;
         width: 748px;
@@ -536,6 +591,7 @@ body {
         white-space: nowrap;
         margin-top: 10px;
       }
+
       span {
         grid-column: 1;
         grid-row: 2;
@@ -551,6 +607,7 @@ body {
         align-items: center;
         gap: 24px;
         margin-top: 20px;
+
         img {
           width: 48px;
           height: 48px;
@@ -575,6 +632,9 @@ body {
           font-size: 16px;
           font-weight: 600;
           margin-right: 300px;
+          &:hover {
+      animation: zoom 2s linear infinite;
+    }
         }
       }
     }
@@ -582,6 +642,7 @@ body {
 
   .carring {
     margin-top: 48px;
+
     .texts {
       h1 {
         font-family: "Inter";
@@ -593,6 +654,7 @@ body {
         margin-left: 490px;
         margin-bottom: 20px;
       }
+
       p {
         width: 628px;
         font-family: "Inter";
@@ -604,11 +666,13 @@ body {
         color: #717171;
       }
     }
+
     .cards {
       display: flex;
       gap: 30px;
       margin-top: 30px;
       margin-left: 180px;
+
       .card {
         position: relative;
         width: 368px;
@@ -624,6 +688,7 @@ body {
           margin-left: 26px;
           margin-top: 30px;
         }
+
         .card_content {
           position: absolute;
           left: 26px;
@@ -653,11 +718,15 @@ body {
             border: none;
             color: #4caf4f;
             cursor: pointer;
+            &:hover {
+      animation: zoom 2s linear infinite;
+    }
           }
         }
       }
     }
   }
+
   .big_text {
     width: 100%;
     min-height: 300px;
@@ -668,6 +737,7 @@ body {
     gap: 32px;
     background-color: #f5f7fa;
     margin-top: 94px;
+
     h2 {
       width: 887px;
       font-family: "Inter";
@@ -676,6 +746,7 @@ body {
       line-height: 76px;
       text-align: center;
     }
+
     button {
       background-color: #4caf4f;
       color: #f5f7fa;
@@ -683,6 +754,9 @@ body {
       width: 178px;
       height: 52px;
       border-radius: 4px;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
     }
   }
 }
@@ -890,6 +964,7 @@ body {
   .carring {
     @media (max-width: 1024px) {
       .texts {
+
         h1,
         p {
           width: auto;
@@ -1029,6 +1104,9 @@ footer.site_footer {
       background-color: #3b464c;
       color: #ffffff;
       cursor: pointer;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
     }
   }
 
@@ -1037,12 +1115,13 @@ footer.site_footer {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    h1{
-      font-family: 'Inter';
-font-weight: 600;
 
-font-size: 20px;
-line-height: 28px;
+    h1 {
+      font-family: 'Inter';
+      font-weight: 600;
+
+      font-size: 20px;
+      line-height: 28px;
 
     }
 
@@ -1082,6 +1161,9 @@ line-height: 28px;
       border-radius: 6px 0 0 6px;
       background-color: #515b60;
       color: #ffffff;
+      &:hover {
+      animation: zoom 2s linear infinite;
+    }
     }
 
     button {
@@ -1091,6 +1173,7 @@ line-height: 28px;
       background-color: #515b60;
       color: #ffffff;
       cursor: pointer;
+
     }
   }
 
@@ -1142,4 +1225,31 @@ line-height: 28px;
       grid-template-columns: minmax(0, 1fr) 44px;
     }
   }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes zoom {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.card_one:hover,
+.card_two:hover,
+.card_three:hover {
+  animation: spin 2s linear infinite;
 }
